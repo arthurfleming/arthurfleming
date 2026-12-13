@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="560" viewBox="0 0 985 560" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace">
 <style>
-.ascii { fill: #81a1c1; font-size: 8px; font-weight: bold; white-space: pre; }
-.line { fill: #d8dee9; font-size: 16px; white-space: pre; }
-.key { fill: #88c0d0; font-weight: bold; }
-.value { fill: #eceff4; }
-.cc { fill: #4c566a; }
-.add { fill: #a3be8c; }
-.del { fill: #bf616a; }
-.header { fill: #81a1c1; font-weight: bold; }
+.ascii { fill: #c9d1d9; font-size: 8px; font-weight: bold; white-space: pre; }
+.line { fill: #c9d1d9; font-size: 16px; white-space: pre; }
+.key { fill: #ffa657; font-weight: bold; }
+.value { fill: #a5d6ff; }
+.cc { fill: #616e7f; }
+.add { fill: #3fb950; }
+.del { fill: #f85149; }
+.header { fill: #c9d1d9; font-weight: bold; }
 </style>
-<rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#2e3440" stroke="#3b4252"/>
+<rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#161b22" stroke="#30363d"/>
 <text x="15" y="50" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                -+++*+=-:+*++++==-==.                           </text>
 <text x="15" y="60" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    :::.    :::::=+=++===+=++==+=-=-=*-.                        </text>
 <text x="15" y="70" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   -=*++===----:---:-:---=++++++++=--===+=-: .                  </text>

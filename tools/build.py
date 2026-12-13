@@ -44,14 +44,14 @@ ASCII_X, ASCII_Y, ASCII_STEP, ASCII_FONT, ASCII_W = 15, 40, 10, 8, 360
 PANEL_X, PANEL_Y, PANEL_STEP = 405, 34, 20
 ASCII_ROWS = 50
 
-# Nord palette
+# GitHub palette (Primer): dark = "Dark default", light = "Light default"
 THEMES = {
-    "dark": dict(bg="#2e3440", border="#3b4252", art="#81a1c1", text="#d8dee9",
-                 key="#88c0d0", value="#eceff4", cc="#4c566a", add="#a3be8c",
-                 dele="#bf616a", header="#81a1c1"),
-    "light": dict(bg="#eceff4", border="#d8dee9", art="#5e81ac", text="#2e3440",
-                  key="#5e81ac", value="#2e3440", cc="#9aa5b8", add="#5d8a3f",
-                  dele="#b8454f", header="#5e81ac"),
+    "dark": dict(bg="#161b22", border="#30363d", art="#c9d1d9", text="#c9d1d9",
+                 key="#ffa657", value="#a5d6ff", cc="#616e7f", add="#3fb950",
+                 dele="#f85149", header="#c9d1d9"),
+    "light": dict(bg="#f6f8fa", border="#d0d7de", art="#24292f", text="#24292f",
+                  key="#953800", value="#0a3069", cc="#c2cfde", add="#1a7f37",
+                  dele="#cf222e", header="#24292f"),
 }
 
 
