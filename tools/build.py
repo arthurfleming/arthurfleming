@@ -45,15 +45,15 @@ PANEL_X, PANEL_Y, PANEL_STEP = 405, 34, 20
 ASCII_ROWS = 50
 
 # Syntax palette (dark from the swatch; light uses the same hues, darkened).
-# key = keywords, value = strings, cc = comments, add = numbers, del = escapes,
-# header = functions, art/text = foreground.
+# header = functions, key = keywords, value = strings, cc = comments,
+# add = added, del = removed, art/text = foreground.
 THEMES = {
-    "dark": dict(bg="#1c1c1e", border="#2e2e32", art="#c4c4c7", text="#c4c4c7",
-                 key="#c6abd6", value="#b4c8a2", cc="#8e8e90", add="#d7b299",
-                 dele="#dcadac", header="#f4f4f5"),
-    "light": dict(bg="#f4f4f5", border="#d0d0d3", art="#3f3f42", text="#3f3f42",
-                 key="#7a5a8a", value="#5a7a4a", cc="#8e8e90", add="#9a6a4a",
-                 dele="#a07070", header="#1c1c1e"),
+    "dark": dict(bg="#1c1c1e", border="#2e2e32", art="#c7c7c9", text="#c7c7c9",
+                 key="#929294", value="#a7c6bc", cc="#747476", add="#97bc9d",
+                 dele="#d0938d", header="#f1f1f4"),
+    "light": dict(bg="#f1f1f4", border="#d0d0d3", art="#3f3f42", text="#3f3f42",
+                 key="#5c5c5e", value="#4a7a70", cc="#747476", add="#4a7a52",
+                 dele="#a0605a", header="#1c1c1e"),
 }
 
 

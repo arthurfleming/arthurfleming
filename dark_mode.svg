@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="560" viewBox="0 0 985 560" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace">
 <style>
-.ascii { fill: #c4c4c7; font-size: 8px; font-weight: bold; white-space: pre; }
-.line { fill: #c4c4c7; font-size: 16px; white-space: pre; }
-.key { fill: #c6abd6; font-weight: bold; }
-.value { fill: #b4c8a2; }
-.cc { fill: #8e8e90; }
-.add { fill: #d7b299; }
-.del { fill: #dcadac; }
-.header { fill: #f4f4f5; font-weight: bold; }
+.ascii { fill: #c7c7c9; font-size: 8px; font-weight: bold; white-space: pre; }
+.line { fill: #c7c7c9; font-size: 16px; white-space: pre; }
+.key { fill: #929294; font-weight: bold; }
+.value { fill: #a7c6bc; }
+.cc { fill: #747476; }
+.add { fill: #97bc9d; }
+.del { fill: #d0938d; }
+.header { fill: #f1f1f4; font-weight: bold; }
 </style>
 <rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#1c1c1e" stroke="#2e2e32"/>
 <text x="15" y="50" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                -+++*+=-:+*++++==-==.                           </text>

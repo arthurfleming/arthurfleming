@@ -2,14 +2,14 @@
 <style>
 .ascii { fill: #3f3f42; font-size: 8px; font-weight: bold; white-space: pre; }
 .line { fill: #3f3f42; font-size: 16px; white-space: pre; }
-.key { fill: #7a5a8a; font-weight: bold; }
-.value { fill: #5a7a4a; }
-.cc { fill: #8e8e90; }
-.add { fill: #9a6a4a; }
-.del { fill: #a07070; }
+.key { fill: #5c5c5e; font-weight: bold; }
+.value { fill: #4a7a70; }
+.cc { fill: #747476; }
+.add { fill: #4a7a52; }
+.del { fill: #a0605a; }
 .header { fill: #1c1c1e; font-weight: bold; }
 </style>
-<rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#f4f4f5" stroke="#d0d0d3"/>
+<rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#f1f1f4" stroke="#d0d0d3"/>
 <text x="15" y="50" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                #+++=+*#%+=++++**#**@                           </text>
 <text x="15" y="60" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    %%%@    %%%%%*+*++***+*++**+*#*#*=#@                        </text>
 <text x="15" y="70" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   #*=++***####%###%#%###*++++++++*##***+*#% @                  </text>
