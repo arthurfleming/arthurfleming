@@ -1,5 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img alt="GitHub profile README" src="light_mode.svg">
-</picture>
+<a href="https://github.com/arthurfleming/arthurfleming">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurfleming/arthurfleming/main/dark_mode.svg">
+    <img alt="Arthur Fleming's GitHub Profile README" src="https://raw.githubusercontent.com/arthurfleming/arthurfleming/main/light_mode.svg">
+  </picture>
+</a>

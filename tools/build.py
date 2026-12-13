@@ -11,28 +11,28 @@ today.py then keeps the numbers (age, commits, followers, lines of code) fresh.
 """
 import html
 import os
+import re
 
 # ----------------------------------------------------------------------------
 # EDIT ME
+# Same lines as the reference card. A "" value hides that line.
 # ----------------------------------------------------------------------------
 PROFILE = {
-    "header": "arthurfleming",  # first line
-    # --- system info (set a value to "" to hide that line) ---
-    "os": "Windows 10, Ubuntu 26.04",
+    "header": "arthurfleming",
+    "os": "Windows 10",
     "host": "Self-taught student",
-    "kernel": "",
+    "kernel": "None",
     "ide": "VS Code, PyCharm",
-    # --- languages ---
-    "lang_programming": "R, Python, Go",
-    "lang_computer": "",
+    "lang_programming": "Python, PowerShell",
+    "lang_computer": "None",
     "lang_real": "Portuguese, English",
-    # --- hobbies ---
-    "hobbies": "math, design, programming",
-    # --- contact ---
-    "email": "flemingsantosa@gmail.com",
+    "hobbies_software": "Data, Design, Programming",
+    "hobbies_hardware": "Raspberry Pi, Arduino",
+    "email_personal": "flemingsantosa@gmail.com",
+    "email_personal_2": "arthurflemingsantos124@gmail.com",
+    "email_work": "artfleming.santos@outlook.com",
     "linkedin": "aflemingsantos",
-    "x": "@AFlemingSantos",
-    "discord": "",
+    "X": "@AFlemingSantos",
 }
 # ----------------------------------------------------------------------------
 
@@ -66,14 +66,23 @@ def leader(n):
     return " " + "." * (n - 2) + " "
 
 
+def key_spans(key):
+    """'Languages.Programming' -> two key tspans joined by a dot, as in the reference card."""
+    return ".".join(f'<tspan class="key">{esc(part)}</tspan>' for part in key.split("."))
+
+
 def kv(key, value, vid=None):
     """One '. key: ..... value' line. Returns SVG tspans."""
     dots = leader(LINE_W - 2 - len(key) - 1 - len(value))
     did = f' id="{vid}_dots"' if vid else ""
     idv = f' id="{vid}"' if vid else ""
-    return (f'<tspan class="cc">. </tspan><tspan class="key">{esc(key)}</tspan>:'
+    return (f'<tspan class="cc">. </tspan>{key_spans(key)}:'
             f'<tspan class="cc"{did}>{dots}</tspan>'
             f'<tspan class="value"{idv}>{esc(value)}</tspan>')
+
+
+def blank():
+    return '<tspan class="cc">. </tspan>'
 
 
 def header(title):
@@ -117,7 +126,7 @@ def stats_loc_line():
             '<tspan class="del" id="loc_del">0</tspan>-- )')
 
 
-def panel_lines():
+def panel_lines(age):
     p = PROFILE
 
     def group(rows):
@@ -125,25 +134,37 @@ def panel_lines():
 
     out = [header(p["header"])]
     out += group([("OS", "os", None)])
-    out.append(kv("Uptime", "0 years, 0 months, 0 days", "age"))
+    out.append(kv("Uptime", age, "age"))
     out += group([("Host", "host", None), ("Kernel", "kernel", None), ("IDE", "ide", None)])
-    out.append(None)
+    out.append(blank())
     out += group([("Languages.Programming", "lang_programming", None),
                   ("Languages.Computer", "lang_computer", None),
                   ("Languages.Real", "lang_real", None)])
-    out.append(None)
-    out += group([("Hobbies", "hobbies", None)])
+    out.append(blank())
+    out += group([("Hobbies.Software", "hobbies_software", None),
+                  ("Hobbies.Hardware", "hobbies_hardware", None)])
     out.append(None)
     out.append(section("Contact"))
-    out += group([("Email", "email", None), ("LinkedIn", "linkedin", None),
-                  ("X", "x", None), ("Discord", "discord", None)])
+    out += group([("Email.Personal", "email_personal", None),
+                  ("Email.Personal", "email_personal_2", None),
+                  ("Email.Work", "email_work", None),
+                  ("LinkedIn", "linkedin", None),
+                  ("Discord", "discord", None)])
     out.append(None)
     out.append(section("GitHub Stats"))
     out += [stats_repos_line(), stats_commits_line(), stats_loc_line()]
     return out
 
 
-def build_svg(theme, art_rows):
+def existing_age(root):
+    path = os.path.join(root, "light_mode.svg")
+    if not os.path.exists(path):
+        return "0 years, 0 months, 0 days"
+    match = re.search(r'id="age">(.*?)</tspan>', open(path, encoding="utf-8").read())
+    return match.group(1) if match else "0 years, 0 months, 0 days"
+
+
+def build_svg(theme, art_rows, age):
     c = THEMES[theme]
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" '
@@ -167,7 +188,7 @@ def build_svg(theme, art_rows):
             out.append(f'<text x="{ASCII_X}" y="{ASCII_Y + i * ASCII_STEP}" class="ascii" '
                        f'textLength="{ASCII_W}" lengthAdjust="spacingAndGlyphs" '
                        f'xml:space="preserve">{esc(row)}</text>')
-    for i, line in enumerate(panel_lines()):
+    for i, line in enumerate(panel_lines(age)):
         if line:
             out.append(f'<text x="{PANEL_X}" y="{PANEL_Y + i * PANEL_STEP}" class="line" '
                        f'xml:space="preserve">{line}</text>')
@@ -177,11 +198,12 @@ def build_svg(theme, art_rows):
 
 def main():
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    age = existing_age(root)
     for theme in THEMES:
         with open(os.path.join(root, "tools", f"ascii_{theme}.txt"), encoding="utf-8") as f:
             rows = f.read().split("\n")[:ASCII_ROWS]
         with open(os.path.join(root, f"{theme}_mode.svg"), "w", encoding="utf-8") as f:
-            f.write(build_svg(theme, rows))
+            f.write(build_svg(theme, rows, age))
     print("Wrote dark_mode.svg and light_mode.svg")
 
 
