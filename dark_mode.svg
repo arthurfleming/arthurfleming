@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="560" viewBox="0 0 985 560" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace">
+<style>
+.ascii { fill: #81a1c1; font-size: 8px; font-weight: bold; white-space: pre; }
+.line { fill: #d8dee9; font-size: 16px; white-space: pre; }
+.key { fill: #88c0d0; font-weight: bold; }
+.value { fill: #eceff4; }
+.cc { fill: #4c566a; }
+.add { fill: #a3be8c; }
+.del { fill: #bf616a; }
+.header { fill: #81a1c1; font-weight: bold; }
+</style>
+<rect x="0.5" y="0.5" width="984" height="559" rx="15" fill="#2e3440" stroke="#3b4252"/>
+<text x="15" y="50" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                -+++*+=-:+*++++==-==.                           </text>
+<text x="15" y="60" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                    :::.    :::::=+=++===+=++==+=-=-=*-.                        </text>
+<text x="15" y="70" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   -=*++===----:---:-:---=++++++++=--===+=-: .                  </text>
+<text x="15" y="80" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 :---=--=-:--:--------==-=+++==-===-:-=--::--+*+=:.             </text>
+<text x="15" y="90" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">             .:.::::-:-:-::.:.--::---::--=+++**+==----:::::.:==-===-            </text>
+<text x="15" y="100" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           .-::::::.::::..:::::::---:::::----=====--:-:...:.:::-:-==-:          </text>
+<text x="15" y="110" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          .-=:-:..:...::::::.:..::::::::::-=+=--::::..::..:::.:--=+*+:-         </text>
+<text x="15" y="120" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         ..--:.:.........::::--:::.:::::---:::::::...........::-=-===-:.        </text>
+<text x="15" y="130" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :-:=-:...::::........:::::::::.:---:::.:..............:---==+==:        </text>
+<text x="15" y="140" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       :-.:--..:...:--::::.......::::---::.:..............::--:::...----:-.     </text>
+<text x="15" y="150" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .-..::.::::::::...::--::::::.......::::................:::==---:.::=::=.    </text>
+<text x="15" y="160" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    :-.::::::::::..:::......:.:...........................::::--=+==-..::=-:    </text>
+<text x="15" y="170" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     -:..........:::..::::::..............................:::-=======-:..---    </text>
+<text x="15" y="180" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     ::::..........:...........................................::--:----::-+    </text>
+<text x="15" y="190" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     -::::...................:...:.....................:::.........::.:---.=    </text>
+<text x="15" y="200" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     ::::::........::..:::::::..::---.:-.:::...........:::::::......::..:--.    </text>
+<text x="15" y="210" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .=.:::....::::::------=-:---==---===:-----:::::-:....:----::::.....::::-.   </text>
+<text x="15" y="220" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .-::::....:.:-==--==----:==----==+++++++======-===+==-::::..........::--    </text>
+<text x="15" y="230" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     :::....::.:-=++====----======++++++++=++==++++++++++===-::........:.:..    </text>
+<text x="15" y="240" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     -.:::..:..-==++++==:=====++++=+++++++++=++++++++++*++++==---.......::-     </text>
+<text x="15" y="250" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .::.:::...:=+=++++==-+++++++++*+++++++++++*++++++++*++++=====:.::......     </text>
+<text x="15" y="260" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .....:....=++-::::::::--=++++*******+****+*++++***+*+++++==+=-.::....       </text>
+<text x="15" y="270" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       ..::...++=------::......::--+++*+******++++++++++++++==++=:..::..        </text>
+<text x="15" y="280" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       .:....:*+++++===-----:::...::-++++++++=-:....:.::...:::=+=...:..         </text>
+<text x="15" y="290" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :--..-***+=::.........::---===+++++++=---::::----=-::::+-...::.         </text>
+<text x="15" y="300" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :*=:.=**+=::.-=:.....=:.:--:=++****+==-::......::=++++++:..:...         </text>
+<text x="15" y="310" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :*==.+**+++++==-::::--:::==--=****+-==::--...:.=-..-++*+..::.           </text>
+<text x="15" y="320" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         =+--=#***+++++++=====-===-==+***++==+=---::.:=+=-==+**-.:-             </text>
+<text x="15" y="330" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          +**=#*****++++++++========++****+=+++++==+++++++****+.-+.             </text>
+<text x="15" y="340" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          .*+=************+++**++++++******+++****+***********=++               </text>
+<text x="15" y="350" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           -+=*****************++++++**#***++***#******##*###*+*                </text>
+<text x="15" y="360" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">             .*#***************+++++***#***++*****#######*##*+#=                </text>
+<text x="15" y="370" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">              *#*************+==+*****###***=**#############*=-                 </text>
+<text x="15" y="380" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">              +##************++*******####******############:                   </text>
+<text x="15" y="390" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">              :#**********++++=+++*****###*#****###########*                    </text>
+<text x="15" y="400" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">               +*****++++++++++=-::=+****+==++***#########*-                    </text>
+<text x="15" y="410" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">               :#***+++++++++++==--====+==++*******##**###-                     </text>
+<text x="15" y="420" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                -#*++++=-----=-=:---==--=-==+++++**##**##=                      </text>
+<text x="15" y="430" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 :*+++===::::--====+++====+=++=-=-+*****+                       </text>
+<text x="15" y="440" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  :*+++++++=--:::::----:-::--:---=+****+:.                      </text>
+<text x="15" y="450" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   =*+++++++===-==--------===+**********+:.-+####*=:.           </text>
+<text x="15" y="460" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   *%#*+++=++=======-===+===++*****++**+++:.#%%%%%@@%#++==-.    </text>
+<text x="15" y="470" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  .#%#+++++=++===--------++******=++***+++=.#%#*#%#%%%#%%%%%%###</text>
+<text x="15" y="480" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                :+***+:+++++++++++++=++++******++++****+*+-:#%##%####%%##%%%%%%%</text>
+<text x="15" y="490" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           .:-=**+**=.:+++=++++*+**+*********+=++++****++=-+%##*%%%%###%%##%###%</text>
+<text x="15" y="500" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        -*#%%#*+***+..=+*++===++++++++****++=+++*++++++++--#%*#%%%@@%%%%#%%%#**#</text>
+<text x="15" y="510" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  .-=+*#%####*+*#++-.-=+*+++=====--=======+++++++++++++=:+#%**%%#%@@@%%%%%%%##%%</text>
+<text x="15" y="520" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-*%%%%**##***+***+=::=++**++++========+=++++++++++++==:-*##*#%%%#%@@@@%%%%%%%#%%</text>
+<text x="15" y="530" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%%###*###*****+*+*-:=++*+**++++++=====++++++++++++=-:-*##**##%%%#%%@@@@%%%%%%%#%</text>
+<text x="405" y="34" class="line" xml:space="preserve"><tspan class="header">arthurfleming --------------------------------------------</tspan></text>
+<text x="405" y="54" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Windows 10, Ubuntu 26.04</tspan></text>
+<text x="405" y="74" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_dots"> .................... </tspan><tspan class="value" id="age">17 years, 8 months, 24 days</tspan></text>
+<text x="405" y="94" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Self-taught student</tspan></text>
+<text x="405" y="114" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">VS Code, PyCharm</tspan></text>
+<text x="405" y="154" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">R, Python, Go</tspan></text>
+<text x="405" y="174" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Portuguese, English</tspan></text>
+<text x="405" y="214" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">math, design, programming</tspan></text>
+<text x="405" y="254" class="line" xml:space="preserve"><tspan class="header">- Contact ------------------------------------------------</tspan></text>
+<text x="405" y="274" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">flemingsantosa@gmail.com</tspan></text>
+<text x="405" y="294" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">aflemingsantos</tspan></text>
+<text x="405" y="314" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">@AFlemingSantos</tspan></text>
+<text x="405" y="354" class="line" xml:space="preserve"><tspan class="header">- GitHub Stats -------------------------------------------</tspan></text>
+<text x="405" y="374" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ........ </tspan><tspan class="value" id="repo_data">0</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">0</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> .......... </tspan><tspan class="value" id="star_data">0</tspan></text>
+<text x="405" y="394" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ....................... </tspan><tspan class="value" id="commit_data">0</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ...... </tspan><tspan class="value" id="follower_data">0</tspan></text>
+<text x="405" y="414" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots"> ................ </tspan><tspan class="value" id="loc_data">0</tspan> ( <tspan class="add" id="loc_add">0</tspan>++, <tspan class="del" id="loc_del">0</tspan>-- )</text>
+</svg>
