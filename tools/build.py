@@ -44,14 +44,16 @@ ASCII_X, ASCII_Y, ASCII_STEP, ASCII_FONT, ASCII_W = 15, 40, 10, 8, 360
 PANEL_X, PANEL_Y, PANEL_STEP = 405, 34, 20
 ASCII_ROWS = 50
 
-# GitHub palette (Primer): dark = "Dark default", light = "Light default"
+# Syntax palette (dark from the swatch; light uses the same hues, darkened).
+# key = keywords, value = strings, cc = comments, add = numbers, del = escapes,
+# header = functions, art/text = foreground.
 THEMES = {
-    "dark": dict(bg="#161b22", border="#30363d", art="#c9d1d9", text="#c9d1d9",
-                 key="#ffa657", value="#a5d6ff", cc="#616e7f", add="#3fb950",
-                 dele="#f85149", header="#c9d1d9"),
-    "light": dict(bg="#f6f8fa", border="#d0d7de", art="#24292f", text="#24292f",
-                  key="#953800", value="#0a3069", cc="#c2cfde", add="#1a7f37",
-                  dele="#cf222e", header="#24292f"),
+    "dark": dict(bg="#1c1c1e", border="#2e2e32", art="#c4c4c7", text="#c4c4c7",
+                 key="#c6abd6", value="#b4c8a2", cc="#8e8e90", add="#d7b299",
+                 dele="#dcadac", header="#f4f4f5"),
+    "light": dict(bg="#f4f4f5", border="#d0d0d3", art="#3f3f42", text="#3f3f42",
+                 key="#7a5a8a", value="#5a7a4a", cc="#8e8e90", add="#9a6a4a",
+                 dele="#a07070", header="#1c1c1e"),
 }
 
 
