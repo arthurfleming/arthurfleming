@@ -32,7 +32,7 @@ PROFILE = {
     "email_personal_2": "arthurflemingsantos124@gmail.com",
     "email_work": "artfleming.santos@outlook.com",
     "linkedin": "aflemingsantos",
-    "X": "@AFlemingSantos",
+    "x": "@AFlemingSantos",
 }
 # ----------------------------------------------------------------------------
 
@@ -149,7 +149,7 @@ def panel_lines(age):
                   ("Email.Personal", "email_personal_2", None),
                   ("Email.Work", "email_work", None),
                   ("LinkedIn", "linkedin", None),
-                  ("Discord", "discord", None)])
+                  ("X", "x", None)])
     out.append(None)
     out.append(section("GitHub Stats"))
     out += [stats_repos_line(), stats_commits_line(), stats_loc_line()]
