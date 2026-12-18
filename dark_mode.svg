@@ -61,7 +61,7 @@
 <text x="15" y="530" class="ascii" textLength="360" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%%###*###*****+*+*-:=++*+**++++++=====++++++++++++=-:-*##**##%%%#%%@@@@%%%%%%%#%</text>
 <text x="405" y="34" class="line" xml:space="preserve"><tspan class="header">arthurfleming --------------------------------------------</tspan></text>
 <text x="405" y="54" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">Windows 10</tspan></text>
-<text x="405" y="74" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_dots"> .................... </tspan><tspan class="value" id="age">17 years, 8 months, 28 days</tspan></text>
+<text x="405" y="74" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_dots"> .................... </tspan><tspan class="value" id="age">17 years, 8 months, 29 days</tspan></text>
 <text x="405" y="94" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Self-taught student</tspan></text>
 <text x="405" y="114" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">None</tspan></text>
 <text x="405" y="134" class="line" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">VS Code, PyCharm</tspan></text>
